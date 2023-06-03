@@ -12,7 +12,7 @@
 # Session 3
 [S03-01 Adaptive Route Optimization FHWA.pdf](https://github.com/BrendaBoyce/Road-Weather-Management/files/11644161/S03-01.Adaptive.Route.Optimization.FHWA.pdf)
 
-# Session 04
+# Session 4
 [S04-01 Dust Detection AZ DOT.pdf](https://github.com/BrendaBoyce/Road-Weather-Management/files/11644166/S04-01.Dust.Detection.AZ.DOT.pdf)
 
 [S04-02 TRB Road Weather & Winter Maintenance Committees' Updates.pdf](https://github.com/BrendaBoyce/Road-Weather-Management/files/11644179/S04-02.TRB.Road.Weather.Winter.Maintenance.Committees.Updates.pdf)
